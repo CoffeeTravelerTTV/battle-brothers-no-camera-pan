@@ -1,0 +1,11 @@
+# --- Copyrighted Battle Brothers game content — NEVER commit/redistribute ---
+# These are decompiled or extracted from a local game install, for research only.
+# (c) Overhype Studios. Kept locally to build the mod; excluded from the public repo.
+_research/*.cnut
+_research/agent.nut
+
+# --- Build output & third-party framework ---
+# The built mod zip is published via GitHub Releases, not committed.
+# Modern Hooks (third-party) is downloaded from its own repo, not redistributed here.
+dist/
+*.zip
